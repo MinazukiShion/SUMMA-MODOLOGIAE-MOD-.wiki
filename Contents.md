@@ -5,11 +5,11 @@
   3. 论MOD制作中可能遇到的困难
   4. 论Mod制作的基本工具
 - **卷一：论代码结构与引擎原理**
-  1. 论Mod的基础代码结构与全局代码结构
+  1. 论引擎的功能与限制
   2. 论Mod的资产包结构
-  3. 论代码与资产的注册和引用
-  4. 论资产包的调用
-  5. 论引擎的功能与限制
+  3. 论Mod的基础代码结构与全局代码结构
+  4. 论代码与资产的注册和引用
+  5. 论资产包的调用
 - **卷二：论物体类代码的结构**
   1. 论物体与物体的类别
      - 1.0. 论物体的类别与作用
@@ -100,11 +100,11 @@
   3. De Difficultatibus in Fabricatione Modulorum Possibilibus
   4. De Instrumentis Fundamentalibus Fabricationis Modulorum
 - **Tomus Primus: De Structura Codicis et Principiis Machinae**
-  1. De Structura Codicis Fundamentali et Globali Modulorum
+  1. De Functionibus et Limitibus Machinae
   2. De Structura Fasciculorum Actorum Modulorum
-  3. De Registratione et Citatione Codicis et Actorum
-  4. De Vocatione Fasciculorum Actorum
-  5. De Functionibus et Limitibus Machinae
+  3. De Structura Codicis Fundamentali et Globali Modulorum
+  4. De Registratione et Citatione Codicis et Actorum
+  5. De Vocatione Fasciculorum Actorum
 - **Tomus Secundus: De Structura Codicis Classium Objectorum**
   1. De Objectis et Categoriis Objectorum
      - 1.0. De Categoriis et Functionibus Objectorum
@@ -195,11 +195,11 @@
   3. О Трудностехъ Возможныхъ въ Създаниі Модалъ
   4. О Основныхъ Орудіяхъ Създаниія Модалъ
 - **Томъ Първый: О Структурѣ Кодовъ и Принципехъ Механизма**
-  1. О Основной и Глобальной Структурѣ Кодовъ Модалъ
+  1. О Функціяхъ и Ограниченіяхъ Механизма
   2. О Структурѣ Пакетовъ Активовъ Модалъ
-  3. О Регистраціи и Ссылкахъ Кодовъ и Активовъ
-  4. О Призываніи Пакетовъ Активовъ
-  5. О Функціяхъ и Ограниченіяхъ Механизма
+  3. О Основной и Глобальной Структурѣ Кодовъ Модалъ
+  4. О Регистраціи и Ссылкахъ Кодовъ и Активовъ
+  5. О Призываніи Пакетовъ Активовъ
 - **Томъ Вторый: О Структурѣ Кодовъ Классовъ Объектовъ**
   1. О Объектахъ и Категоріяхъ Объектовъ
      - 1.0. О Категоріяхъ и Дѣйствіяхъ Объектовъ
